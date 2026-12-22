@@ -4,7 +4,7 @@ Explore AI-READI sensors, signals, and clinical assessments through an interacti
 
 ## Run locally
 
-Install [Node.js](https://nodejs.org/) 22.18 or newer and [pnpm](https://pnpm.io/installation) 12.29.0. Then open a terminal and run:
+Install [Node.js](https://nodejs.org/) 24.13.0 and [pnpm](https://pnpm.io/installation) 12.29.0. Then open a terminal and run:
 
 ```sh
 git clone https://github.com/billchen0/AI-READI-Phenome.git

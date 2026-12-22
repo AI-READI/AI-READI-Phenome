@@ -30,7 +30,7 @@
   "packageManager": "pnpm@12.29.0",
   "description": "Interactive 3D showcase of AI-READI measurement domains",
   "engines": {
-    "node": ">=22.18",
+    "node": "24.13.0",
     "pnpm": "12.29.0"
 
   }
