@@ -4,13 +4,13 @@ Explore AI-READI sensors, signals, and clinical assessments through an interacti
 
 ## Run locally
 
-Install [Node.js](https://nodejs.org/) 22.18 or newer, which includes npm. Then open a terminal and run:
+Install [Node.js](https://nodejs.org/) 24.13.0 and [pnpm](https://pnpm.io/installation) 12.29.0. Then open a terminal and run:
 
 ```sh
 git clone https://github.com/billchen0/AI-READI-Phenome.git
 cd AI-READI-Phenome
-npm ci
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) in your browser. Drag to rotate the body, use the zoom controls, and select a sensor or organ to open its measurements. **All modalities** lists every view. Press `Ctrl+C` in the terminal to stop the app.
@@ -18,8 +18,8 @@ Open [http://localhost:5173](http://localhost:5173) in your browser. Drag to rot
 ## Build and preview
 
 ```sh
-npm run build
-npm run preview
+pnpm build
+pnpm preview
 ```
 
 Open [http://localhost:4173](http://localhost:4173). The production files are written to `dist/`.
